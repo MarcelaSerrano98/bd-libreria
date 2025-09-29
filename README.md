@@ -1,7 +1,7 @@
 # 📚 Base de Datos - Tienda de Libros
 
 Se diseña una base de datos para una tienda de libros. La base de datos debe permitir el registro y gestión de libros, autores, clientes, pedidos y transacciones de compra. Se crea un diagrama UML E-R que represente la estructura de la base de datos y entregar una documentación detallada que explique las decisiones de diseño, las relaciones entre las tablas y las restricciones impuestas.
-Permite manejar **inventario, clientes, pedidos, autores y transacciones**.
+Permite manejar **libros, clientes, pedidos, autores y transacciones**.
 
 ## 📊 Contenido
 - `esquema.png` → Diagrama UML E-R
@@ -19,28 +19,10 @@ Permite manejar **inventario, clientes, pedidos, autores y transacciones**.
 - **pedidos**: cliente, fecha, estado
 - **nacionalidades**: crear las nacionalidades
 - **pedidos_libros**: relación entre pedidos y libros con cantidades
-- **transacciones**: pedido, método de pago, total, fecha
-
-
-
-
-
-
-
-
-
-
-
-
-## 🔑 Restricciones
-- ISBN y correo de cliente únicos
-- Relación N:M entre libros y autores
-- Cada pedido genera una transacción
-- Estados de pedido: `pendiente`, `procesado`, `completado`
+- **transacciones**: pedido, método de pago,estado, total, fecha
 
 
 
 ## 🚀 Uso
 1. Clona el repositorio:
-   ```bash
-   git clone <URL_DEL_REPO>
+   git clone <https://github.com/MarcelaSerrano98/bd-libreria.git>
