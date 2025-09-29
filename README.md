@@ -9,16 +9,15 @@ Permite manejar **libros, clientes, pedidos, autores y transacciones**.
 - `documentacion.pdf` → Documento con explicación del diseño
 
 ## 🗂️ Tablas principales
-- **libros**: título, ISBN único, precio, stock, editorial, categoría
-- **categorias**: crear las categorias
-- **editoriales**: crear las editoriales
-- **autores**: nombre, fecha nacimiento, nacionalidad
-- **autores_libros**: relacion entres autores y libros
-- **clientes**: nombre, email único, teléfono, dirección
-- **pedidos**: cliente, fecha, estado
-- **pedidos**: cliente, fecha, estado
-- **nacionalidades**: crear las nacionalidades
-- **pedidos_libros**: relación entre pedidos y libros con cantidades
+- **libros**: Creacion de un libro con título, ISBN único, precio, stock, editorial, categoría
+- **categorias**: crear las categorias para los libros
+- **editoriales**: crear las editoriales para los libros
+- **autores**: creacion de los autores con nombre, fecha nacimiento
+- **autores_libros**: se crea una relacion  entre autores y libros
+- **clientes**: creacion de un cliente con nombre, email único, teléfono, dirección
+- **pedidos**: creacion de un pedido de compra cliente, fecha, estado
+- **nacionalidades**: crear las nacionalidades para los autores
+- **pedidos_libros**: se crea una relación entre pedidos y libros con cantidades
 - **transacciones**: pedido, método de pago,estado, total, fecha
 
 
