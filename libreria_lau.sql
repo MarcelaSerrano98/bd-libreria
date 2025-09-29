@@ -58,7 +58,7 @@ CREATE TABLE `pedidos_libros`(
     `id_libro_fk` INT NOT NULL,
     PRIMARY KEY(`id_libro_fk`)
 );
-CREATE TABLE `nacionalidad`(
+CREATE TABLE `nacionalidades`(
     `id` INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
     `nacionalidad` VARCHAR(100) NOT NULL
 );
@@ -79,7 +79,7 @@ ALTER TABLE
 ALTER TABLE
     `transacciones` ADD CONSTRAINT `transacciones_id_pedido_fk_foreign` FOREIGN KEY(`id_pedido_fk`) REFERENCES `pedidos`(`id`);
 ALTER TABLE
-    `autores` ADD CONSTRAINT `autores_id_nacionalidad_fk_foreign` FOREIGN KEY(`id_nacionalidad_fk`) REFERENCES `nacionalidad`(`id`);
+    `autores` ADD CONSTRAINT `autores_id_nacionalidad_fk_foreign` FOREIGN KEY(`id_nacionalidad_fk`) REFERENCES `nacionalidades`(`id`);
 ALTER TABLE
     `pedidos_libros` ADD CONSTRAINT `pedidos_libros_id_pedido_fk_foreign` FOREIGN KEY(`id_pedido_fk`) REFERENCES `libros`(`id`);
 ALTER TABLE
