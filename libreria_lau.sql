@@ -27,7 +27,6 @@ ALTER TABLE
     `clientes` ADD UNIQUE `clientes_email_unique`(`email`);
 CREATE TABLE `pedidos`(
     `id` INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
-    `cantidad` INT NOT NULL,
     `fecha_compra` DATETIME NOT NULL,
     `estado` ENUM(
         'pendiente',
@@ -37,7 +36,7 @@ CREATE TABLE `pedidos`(
     `id_cliente_fk` INT NOT NULL
 );
 CREATE TABLE `transacciones`(
-    `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `id` INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
     `fecha_transaccion` INT NOT NULL,
     `metodo_de_pago` ENUM(
         'tarjeta de crédito',
@@ -56,6 +55,7 @@ CREATE TABLE `autores_libros`(
 CREATE TABLE `pedidos_libros`(
     `id_pedido_fk` INT UNSIGNED NOT NULL AUTO_INCREMENT,
     `id_libro_fk` INT NOT NULL,
+    `cantidad` INT NOT NULL,
     PRIMARY KEY(`id_libro_fk`)
 );
 CREATE TABLE `nacionalidades`(
